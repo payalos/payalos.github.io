@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payal Oswal — Work &amp; Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top">Payal Oswal</a>
+    <nav>
+      <a href="#top" class="on">Home</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="cta-outline" href="#contact">Get in touch</a>
+  </header>
+
+  <main id="top" class="hero">
+    <div class="headline-wrap">
+      <h1>
+        <span class="headline-line">
+          I’m
+          <span class="face-wrap">
+            <span class="scribble" aria-hidden="true">
+              <span class="scribble-text">Finance &amp; equity research</span>
+              <svg class="scribble-arrow" viewBox="0 0 72 88" fill="none" aria-hidden="true">
+                <path class="scribble-curve" d="M6 8 C 36 10, 64 26, 52 76" />
+                <path class="scribble-head" d="M40 64 L52 80 L64 62" />
+              </svg>
+            </span>
+            <img class="face" src="my_portrait.png" alt="Payal Oswal" width="96" height="96" />
+          </span>
+          the analyst who makes
+        </span>
+        <br />
+        “just run the
+        <span class="chip" aria-hidden="true">%</span>
+        numbers”
+        <br />
+        actually happen.
+      </h1>
+    </div>
+
+    <p class="support">
+      Research notes, company models, and ~3 years across research &amp; finance ops.
+      Seeking equity research / financial analyst roles in India or Dubai.
+    </p>
+
+    <a class="cta-solid" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+  </main>
+
+  <section class="trust">
+    <div class="ruler" aria-hidden="true"></div>
+    <p class="trust-label">Proof points</p>
+    <div class="logos">
+      <div><strong>30–40</strong><span>companies / mo</span></div>
+      <div><strong>15+</strong><span>sectors</span></div>
+      <div><strong>4+</strong><span>juniors mentored</span></div>
+      <div><strong>CA L1</strong><span>ICAI cleared</span></div>
+      <div><strong>MBA</strong><span>SPPU 2024</span></div>
+      <div><strong>NSE/BSE</strong><span>own capital</span></div>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <h2>Work</h2>
+    <p class="lead">Research notes and models will be added here as they are ready to share.</p>
+    <div class="cards">
+      <article>
+        <span>Research PDF</span>
+        <h3>Equity research note</h3>
+        <p>Thesis, drivers, risks on an NSE company.</p>
+      </article>
+      <article>
+        <span>Excel model</span>
+        <h3>Company financial model</h3>
+        <p>Three-statement / valuation model.</p>
+      </article>
+      <article>
+        <span>Sector note</span>
+        <h3>Comparative analysis</h3>
+        <p>Peer / sector framing from research practice.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience" class="section muted-bg">
+    <h2>Experience</h2>
+    <ul class="jobs">
+      <li>
+        <strong>Auquan — Senior Researcher</strong>
+        <span>Oct 2023 – Jan 2025</span>
+        <p>30–40 companies/month · 15+ sectors · mentored 4+</p>
+      </li>
+      <li>
+        <strong>Infosys BPM — Process Specialist</strong>
+        <span>Feb 2025 – May 2025</span>
+        <p>Supplier / third-party due diligence · Aravo · SAP</p>
+      </li>
+      <li>
+        <strong>Feast — Financial Analyst</strong>
+        <span>Sep 2022 – Oct 2023</span>
+        <p>AP/AR, journals, records · CA firm coordination</p>
+      </li>
+      <li>
+        <strong>Infosys BPM — Junior Accountant</strong>
+        <span>May 2022 – Sep 2022</span>
+        <p>P2P / AP invoice processing &amp; matching</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About</h2>
+    <p class="lead narrow">
+      Finance-first positioning for equity research and analyst roles. Company research depth from Auquan,
+      plus procurement diligence and finance-ops foundations. Based in Pune; open to India &amp; Dubai.
+    </p>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h2>Contact</h2>
+    <p class="lead">Pune · Remote, hybrid, or relocate</p>
+    <div class="contact-row">
+      <a href="mailto:payalos567@gmail.com">payalos567@gmail.com</a>
+      <a href="tel:+919028871217">+91-9028871217</a>
+      <a href="https://www.linkedin.com/in/payaloswal/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="cta-solid small" href="Payal_Oswal_Resume.pdf">Résumé</a>
+    </div>
+  </section>
+
+  <footer>
+    <span>Payal Oswal</span>
+    <span>Not financial advice</span>
+  </footer>
+
+  <script>
+    document.querySelectorAll(".nav a").forEach((a) => {
+      a.addEventListener("click", () => {
+        document.querySelectorAll(".nav a").forEach((x) => x.classList.remove("on"));
+        if (a.getAttribute("href")?.startsWith("#")) a.classList.add("on");
+      });
+    });
+  </script>
+</body>
+</html>
